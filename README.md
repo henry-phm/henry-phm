@@ -10,6 +10,3 @@ I build developer tools, frontend systems, and experimental products.
 - Frontend: React, Angular, Vue
 - Backend: Node.js
 - Mobile: React Native, Flutter, SwiftUI
-
-## 📊 Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=henry-phm&show_icons=true)
